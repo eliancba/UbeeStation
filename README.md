@@ -1,43 +1,57 @@
 # UBEEstation
 
-**Sistema de despacho y gestión operativa para remiserías.**
+![UBEEstation · Una central. Toda tu flota.](./presentacion/portada.svg)
 
-UBEEstation es una herramienta diseñada para agilizar el despacho de viajes, el control de la flota y el arqueo de caja en remiserías, operando de manera rápida y sin ventanas emergentes molestas.
+**Despacho y gestión de flota para remiserías.** Coordiná móviles, choferes y viajes desde una sola pantalla.
+
+[![PROBAR DEMO ONLINE](./presentacion/demo.svg)](https://eliancba.github.io/UbeeStation-Demo/)
+[![DESCARGAR DEMO PARA WINDOWS](./presentacion/windows.svg)](https://github.com/eliancba/UbeeStation-Downloads/releases/download/v1.0.0-beta.demo.1/Ubee-Demo.exe)
+[![VISITAR SITIO OFICIAL](./presentacion/site.svg)](https://ubeestation.pages.dev/)
+[![SOLICITAR VERSIÓN COMPLETA](./presentacion/contacto.svg)](https://wa.me/5493576529930?text=%C2%A1Hola%21%20Estoy%20interesado%20en%20UBEEstation%20y%20quisiera%20conocer%20m%C3%A1s%20sobre%20la%20versi%C3%B3n%20completa%20para%20mi%20remiser%C3%ADa.)
+
+La demo online abre en el navegador sin registro. La demo descargable funciona en Windows 10 y 11 x64. Para usar UBEEstation en tu remisería, solicitá acceso por WhatsApp.
 
 ## Características
 
-- 🚖 **Gestión de Flota:** Control de choferes, móviles y estados (Libre / En viaje).
-- ⚡ **Despacho Rápido:** Creación de viajes con un solo clic y gestión de cola de pendientes.
-- 📊 **Panel de Insights:** Estadísticas en tiempo real del turno (Efectivo, Transferencias, Fiados, Neto Caja).
-- 📜 **Historial Permanente:** Registro inmutable de todos los viajes finalizados y cancelados.
-- 💾 **Backups Locales:** Copias de seguridad de la base de datos con un clic.
+- Despacho por móvil, cronómetros, pendientes y reservas.
+- Asignación de choferes, operadores y turnos.
+- Historial, Analytics y exportación a Excel.
+- Edición Completa con operación y respaldos locales.
 
-## Requisitos Previos
+## Así se ve UBEEstation
 
-Asegúrate de tener instalado **Python 3.8** o superior en tu computadora. Puedes descargarlo desde [python.org](https://www.python.org/downloads/). 
-*(Durante la instalación, asegúrate de marcar la casilla **"Add Python to PATH"**).*
+**Dispatch Station** · Una flota de ejemplo con viajes, pendientes y reservas.
 
-## Instalación
+[![Captura real de Dispatch Station con 20 móviles ficticios](./presentacion/despacho.jpg)](./presentacion/despacho.jpg)
 
-1. Descarga o clona este repositorio en tu computadora.
-2. Abre una terminal (o consola de comandos) en la carpeta del proyecto.
-3. Instala las dependencias necesarias ejecutando:
-   ```bash
-   pip install -r requirements.txt
-   ```
+<details>
+<summary>Ver Analytics</summary>
 
-## Uso
+[![Captura real de Analytics en tema oscuro con importes ficticios](./presentacion/analytics.jpg)](./presentacion/analytics.jpg)
 
-Para iniciar el sistema, simplemente haz doble clic en el archivo `run.bat` (en Windows), o ejecuta el siguiente comando en la terminal:
+</details>
 
-```bash
-python main.py
-```
+**Autor:** Elian Alexander Pucheta · [Contacto por WhatsApp](https://wa.me/5493576529930?text=%C2%A1Hola%21%20Estoy%20interesado%20en%20UBEEstation%20y%20quisiera%20conocer%20m%C3%A1s%20sobre%20la%20versi%C3%B3n%20completa%20para%20mi%20remiser%C3%ADa.)
 
-### Primeros pasos recomendados:
-1. Ve a la sección **Choferes** y agrega tus móviles.
-2. En la barra lateral, haz clic en el `+` junto a "Operador..." para agregar tu nombre.
-3. Ve a **Despacho** y comienza a cargar viajes.
+<details>
+<summary>Versión histórica de escritorio</summary>
 
----
-*Desarrollado para agilizar tu remisería las 24 horas.*
+Esta es la portada oficial de UBEEstation. El proyecto original de escritorio en Python sigue en este repositorio, con su código e historial. Consultá las [instrucciones de la versión histórica](./README-HISTORICO.md).
+
+### Requisitos Previos
+
+[Ver requisitos de la versión histórica](./README-HISTORICO.md#requisitos-previos).
+
+### Instalación
+
+[Ver instalación de la versión histórica](./README-HISTORICO.md#instalación).
+
+### Uso
+
+[Ver uso de la versión histórica](./README-HISTORICO.md#uso).
+
+#### Primeros pasos recomendados:
+
+[Ver primeros pasos de la versión histórica](./README-HISTORICO.md#primeros-pasos-recomendados).
+
+</details>
